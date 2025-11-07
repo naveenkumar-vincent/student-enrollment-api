@@ -1,0 +1,15 @@
+C:\Users\HP\source\repos\StudentEnrollmentApp\StudentEnrollmentApp.Application\bin\Debug\net9.0\StudentEnrollmentApp.Application.deps.json
+C:\Users\HP\source\repos\StudentEnrollmentApp\StudentEnrollmentApp.Application\bin\Debug\net9.0\StudentEnrollmentApp.Application.dll
+C:\Users\HP\source\repos\StudentEnrollmentApp\StudentEnrollmentApp.Application\bin\Debug\net9.0\StudentEnrollmentApp.Application.pdb
+C:\Users\HP\source\repos\StudentEnrollmentApp\StudentEnrollmentApp.Application\bin\Debug\net9.0\StudentEnrollmentApp.Domain.dll
+C:\Users\HP\source\repos\StudentEnrollmentApp\StudentEnrollmentApp.Application\bin\Debug\net9.0\StudentEnrollmentApp.Domain.pdb
+C:\Users\HP\source\repos\StudentEnrollmentApp\StudentEnrollmentApp.Application\obj\Debug\net9.0\StudentEnrollmentApp.Application.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\StudentEnrollmentApp\StudentEnrollmentApp.Application\obj\Debug\net9.0\StudentEnrollmentApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\StudentEnrollmentApp\StudentEnrollmentApp.Application\obj\Debug\net9.0\StudentEnrollmentApp.Application.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\StudentEnrollmentApp\StudentEnrollmentApp.Application\obj\Debug\net9.0\StudentEnrollmentApp.Application.AssemblyInfo.cs
+C:\Users\HP\source\repos\StudentEnrollmentApp\StudentEnrollmentApp.Application\obj\Debug\net9.0\StudentEnrollmentApp.Application.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\StudentEnrollmentApp\StudentEnrollmentApp.Application\obj\Debug\net9.0\StudentE.4E45004D.Up2Date
+C:\Users\HP\source\repos\StudentEnrollmentApp\StudentEnrollmentApp.Application\obj\Debug\net9.0\StudentEnrollmentApp.Application.dll
+C:\Users\HP\source\repos\StudentEnrollmentApp\StudentEnrollmentApp.Application\obj\Debug\net9.0\refint\StudentEnrollmentApp.Application.dll
+C:\Users\HP\source\repos\StudentEnrollmentApp\StudentEnrollmentApp.Application\obj\Debug\net9.0\StudentEnrollmentApp.Application.pdb
+C:\Users\HP\source\repos\StudentEnrollmentApp\StudentEnrollmentApp.Application\obj\Debug\net9.0\ref\StudentEnrollmentApp.Application.dll

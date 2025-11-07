@@ -1,0 +1,517 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B1B432FD-DAF1-4934-9722-7C5E25311A2E}|StudentEnrollmentApp.API\\StudentEnrollmentApp.API.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.api\\graphql\\studentmutation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1B432FD-DAF1-4934-9722-7C5E25311A2E}|StudentEnrollmentApp.API\\StudentEnrollmentApp.API.csproj|solutionrelative:studentenrollmentapp.api\\graphql\\studentmutation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1B432FD-DAF1-4934-9722-7C5E25311A2E}|StudentEnrollmentApp.API\\StudentEnrollmentApp.API.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.api\\graphql\\studentquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1B432FD-DAF1-4934-9722-7C5E25311A2E}|StudentEnrollmentApp.API\\StudentEnrollmentApp.API.csproj|solutionrelative:studentenrollmentapp.api\\graphql\\studentquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63BF19BB-BA77-4B34-A3F0-9EC1577FA0F0}|StudentEnrollmentApp.Infrastructure\\StudentEnrollmentApp.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.infrastructure\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63BF19BB-BA77-4B34-A3F0-9EC1577FA0F0}|StudentEnrollmentApp.Infrastructure\\StudentEnrollmentApp.Infrastructure.csproj|solutionrelative:studentenrollmentapp.infrastructure\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63BF19BB-BA77-4B34-A3F0-9EC1577FA0F0}|StudentEnrollmentApp.Infrastructure\\StudentEnrollmentApp.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63BF19BB-BA77-4B34-A3F0-9EC1577FA0F0}|StudentEnrollmentApp.Infrastructure\\StudentEnrollmentApp.Infrastructure.csproj|solutionrelative:studentenrollmentapp.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63BF19BB-BA77-4B34-A3F0-9EC1577FA0F0}|StudentEnrollmentApp.Infrastructure\\StudentEnrollmentApp.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.infrastructure\\persistence\\databaseseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63BF19BB-BA77-4B34-A3F0-9EC1577FA0F0}|StudentEnrollmentApp.Infrastructure\\StudentEnrollmentApp.Infrastructure.csproj|solutionrelative:studentenrollmentapp.infrastructure\\persistence\\databaseseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1EC27A-48E9-4C74-9C1F-47C8791A48D7}|StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.application\\queries\\getstudentbyid\\getstudentbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C1EC27A-48E9-4C74-9C1F-47C8791A48D7}|StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj|solutionrelative:studentenrollmentapp.application\\queries\\getstudentbyid\\getstudentbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1EC27A-48E9-4C74-9C1F-47C8791A48D7}|StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.application\\queries\\getallstudents\\getallstudentshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C1EC27A-48E9-4C74-9C1F-47C8791A48D7}|StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj|solutionrelative:studentenrollmentapp.application\\queries\\getallstudents\\getallstudentshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1EC27A-48E9-4C74-9C1F-47C8791A48D7}|StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.application\\commands\\updatestudent\\updatestudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C1EC27A-48E9-4C74-9C1F-47C8791A48D7}|StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj|solutionrelative:studentenrollmentapp.application\\commands\\updatestudent\\updatestudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1EC27A-48E9-4C74-9C1F-47C8791A48D7}|StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.application\\commands\\createstudent\\createstudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C1EC27A-48E9-4C74-9C1F-47C8791A48D7}|StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj|solutionrelative:studentenrollmentapp.application\\commands\\createstudent\\createstudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1EC27A-48E9-4C74-9C1F-47C8791A48D7}|StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.application\\commands\\createstudent\\createstudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C1EC27A-48E9-4C74-9C1F-47C8791A48D7}|StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj|solutionrelative:studentenrollmentapp.application\\commands\\createstudent\\createstudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1EC27A-48E9-4C74-9C1F-47C8791A48D7}|StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.application\\mappings\\mapsterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C1EC27A-48E9-4C74-9C1F-47C8791A48D7}|StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj|solutionrelative:studentenrollmentapp.application\\mappings\\mapsterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1EC27A-48E9-4C74-9C1F-47C8791A48D7}|StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.application\\interfaces\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C1EC27A-48E9-4C74-9C1F-47C8791A48D7}|StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj|solutionrelative:studentenrollmentapp.application\\interfaces\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1B432FD-DAF1-4934-9722-7C5E25311A2E}|StudentEnrollmentApp.API\\StudentEnrollmentApp.API.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1B432FD-DAF1-4934-9722-7C5E25311A2E}|StudentEnrollmentApp.API\\StudentEnrollmentApp.API.csproj|solutionrelative:studentenrollmentapp.api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1B432FD-DAF1-4934-9722-7C5E25311A2E}|StudentEnrollmentApp.API\\StudentEnrollmentApp.API.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1B432FD-DAF1-4934-9722-7C5E25311A2E}|StudentEnrollmentApp.API\\StudentEnrollmentApp.API.csproj|solutionrelative:studentenrollmentapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1B432FD-DAF1-4934-9722-7C5E25311A2E}|StudentEnrollmentApp.API\\StudentEnrollmentApp.API.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B1B432FD-DAF1-4934-9722-7C5E25311A2E}|StudentEnrollmentApp.API\\StudentEnrollmentApp.API.csproj|solutionrelative:studentenrollmentapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63B5CC2-9475-4F67-BB84-7B9F69456690}|StudentEnrollmentApp.Domain\\StudentEnrollmentApp.Domain.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.domain\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63B5CC2-9475-4F67-BB84-7B9F69456690}|StudentEnrollmentApp.Domain\\StudentEnrollmentApp.Domain.csproj|solutionrelative:studentenrollmentapp.domain\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63B5CC2-9475-4F67-BB84-7B9F69456690}|StudentEnrollmentApp.Domain\\StudentEnrollmentApp.Domain.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.domain\\entities\\bankinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63B5CC2-9475-4F67-BB84-7B9F69456690}|StudentEnrollmentApp.Domain\\StudentEnrollmentApp.Domain.csproj|solutionrelative:studentenrollmentapp.domain\\entities\\bankinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63B5CC2-9475-4F67-BB84-7B9F69456690}|StudentEnrollmentApp.Domain\\StudentEnrollmentApp.Domain.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.domain\\entities\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63B5CC2-9475-4F67-BB84-7B9F69456690}|StudentEnrollmentApp.Domain\\StudentEnrollmentApp.Domain.csproj|solutionrelative:studentenrollmentapp.domain\\entities\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63B5CC2-9475-4F67-BB84-7B9F69456690}|StudentEnrollmentApp.Domain\\StudentEnrollmentApp.Domain.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.domain\\entities\\academicinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63B5CC2-9475-4F67-BB84-7B9F69456690}|StudentEnrollmentApp.Domain\\StudentEnrollmentApp.Domain.csproj|solutionrelative:studentenrollmentapp.domain\\entities\\academicinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63B5CC2-9475-4F67-BB84-7B9F69456690}|StudentEnrollmentApp.Domain\\StudentEnrollmentApp.Domain.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.domain\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63B5CC2-9475-4F67-BB84-7B9F69456690}|StudentEnrollmentApp.Domain\\StudentEnrollmentApp.Domain.csproj|solutionrelative:studentenrollmentapp.domain\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63B5CC2-9475-4F67-BB84-7B9F69456690}|StudentEnrollmentApp.Domain\\StudentEnrollmentApp.Domain.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.domain\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63B5CC2-9475-4F67-BB84-7B9F69456690}|StudentEnrollmentApp.Domain\\StudentEnrollmentApp.Domain.csproj|solutionrelative:studentenrollmentapp.domain\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63BF19BB-BA77-4B34-A3F0-9EC1577FA0F0}|StudentEnrollmentApp.Infrastructure\\StudentEnrollmentApp.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.infrastructure\\migrations\\20251009093847_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63BF19BB-BA77-4B34-A3F0-9EC1577FA0F0}|StudentEnrollmentApp.Infrastructure\\StudentEnrollmentApp.Infrastructure.csproj|solutionrelative:studentenrollmentapp.infrastructure\\migrations\\20251009093847_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Infrastructure\\Migrations\\20251009093612_FixRelationships.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StudentEnrollmentApp.Infrastructure\\Migrations\\20251009093612_FixRelationships.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F63B5CC2-9475-4F67-BB84-7B9F69456690}|StudentEnrollmentApp.Domain\\StudentEnrollmentApp.Domain.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.domain\\entities\\parent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F63B5CC2-9475-4F67-BB84-7B9F69456690}|StudentEnrollmentApp.Domain\\StudentEnrollmentApp.Domain.csproj|solutionrelative:studentenrollmentapp.domain\\entities\\parent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1EC27A-48E9-4C74-9C1F-47C8791A48D7}|StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.application\\studentenrollmentapp.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3C1EC27A-48E9-4C74-9C1F-47C8791A48D7}|StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj|solutionrelative:studentenrollmentapp.application\\studentenrollmentapp.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63BF19BB-BA77-4B34-A3F0-9EC1577FA0F0}|StudentEnrollmentApp.Infrastructure\\StudentEnrollmentApp.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.infrastructure\\studentenrollmentapp.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{63BF19BB-BA77-4B34-A3F0-9EC1577FA0F0}|StudentEnrollmentApp.Infrastructure\\StudentEnrollmentApp.Infrastructure.csproj|solutionrelative:studentenrollmentapp.infrastructure\\studentenrollmentapp.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.305\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1EC27A-48E9-4C74-9C1F-47C8791A48D7}|StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.application\\commands\\deletestudent\\deletestudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C1EC27A-48E9-4C74-9C1F-47C8791A48D7}|StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj|solutionrelative:studentenrollmentapp.application\\commands\\deletestudent\\deletestudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C1EC27A-48E9-4C74-9C1F-47C8791A48D7}|StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.application\\commands\\deletestudent\\deletestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C1EC27A-48E9-4C74-9C1F-47C8791A48D7}|StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj|solutionrelative:studentenrollmentapp.application\\commands\\deletestudent\\deletestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63BF19BB-BA77-4B34-A3F0-9EC1577FA0F0}|StudentEnrollmentApp.Infrastructure\\StudentEnrollmentApp.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\studentenrollmentapp\\studentenrollmentapp.infrastructure\\migrations\\20251010071936_fixedrelationships.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63BF19BB-BA77-4B34-A3F0-9EC1577FA0F0}|StudentEnrollmentApp.Infrastructure\\StudentEnrollmentApp.Infrastructure.csproj|solutionrelative:studentenrollmentapp.infrastructure\\migrations\\20251010071936_fixedrelationships.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GetStudentByIdHandler.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Application\\Queries\\GetStudentById\\GetStudentByIdHandler.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Application\\Queries\\GetStudentById\\GetStudentByIdHandler.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Application\\Queries\\GetStudentById\\GetStudentByIdHandler.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.Application\\Queries\\GetStudentById\\GetStudentByIdHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T09:27:01.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DatabaseSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Infrastructure\\Persistence\\DatabaseSeeder.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Infrastructure\\Persistence\\DatabaseSeeder.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Infrastructure\\Persistence\\DatabaseSeeder.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.Infrastructure\\Persistence\\DatabaseSeeder.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T06:04:04.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAAGAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T07:34:56.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Infrastructure\\Repositories\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Infrastructure\\Repositories\\StudentRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Infrastructure\\Repositories\\StudentRepository.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.Infrastructure\\Repositories\\StudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T07:20:33.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentQuery.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.API\\GraphQL\\StudentQuery.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.API\\GraphQL\\StudentQuery.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.API\\GraphQL\\StudentQuery.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.API\\GraphQL\\StudentQuery.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAA0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:47:40.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentMutation.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.API\\GraphQL\\StudentMutation.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.API\\GraphQL\\StudentMutation.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.API\\GraphQL\\StudentMutation.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.API\\GraphQL\\StudentMutation.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T08:23:37.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetAllStudentsHandler.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Application\\Queries\\GetAllStudents\\GetAllStudentsHandler.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Application\\Queries\\GetAllStudents\\GetAllStudentsHandler.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Application\\Queries\\GetAllStudents\\GetAllStudentsHandler.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.Application\\Queries\\GetAllStudents\\GetAllStudentsHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:41:55.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UpdateStudentHandler.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Application\\Commands\\UpdateStudent\\UpdateStudentHandler.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Application\\Commands\\UpdateStudent\\UpdateStudentHandler.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Application\\Commands\\UpdateStudent\\UpdateStudentHandler.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.Application\\Commands\\UpdateStudent\\UpdateStudentHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:50:16.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreateStudentHandler.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Application\\Commands\\CreateStudent\\CreateStudentHandler.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Application\\Commands\\CreateStudent\\CreateStudentHandler.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Application\\Commands\\CreateStudent\\CreateStudentHandler.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.Application\\Commands\\CreateStudent\\CreateStudentHandler.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAAEsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T10:40:52.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateStudentCommand.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Application\\Commands\\CreateStudent\\CreateStudentCommand.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Application\\Commands\\CreateStudent\\CreateStudentCommand.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Application\\Commands\\CreateStudent\\CreateStudentCommand.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.Application\\Commands\\CreateStudent\\CreateStudentCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T04:33:17.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MapsterConfig.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Application\\Mappings\\MapsterConfig.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Application\\Mappings\\MapsterConfig.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Application\\Mappings\\MapsterConfig.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.Application\\Mappings\\MapsterConfig.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T04:49:32.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IStudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Application\\Interfaces\\IStudentRepository.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Application\\Interfaces\\IStudentRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Application\\Interfaces\\IStudentRepository.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.Application\\Interfaces\\IStudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T04:36:36.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.API\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.API\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.API\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.API\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T08:15:40.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.API\\Program.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.API\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.API\\Program.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T08:18:00.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.API\\appsettings.json",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.API\\appsettings.json",
+              "RelativeToolTip": "StudentEnrollmentApp.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-06T07:38:56.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20251010071936_FixedRelationships.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Infrastructure\\Migrations\\20251010071936_FixedRelationships.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Infrastructure\\Migrations\\20251010071936_FixedRelationships.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Infrastructure\\Migrations\\20251010071936_FixedRelationships.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.Infrastructure\\Migrations\\20251010071936_FixedRelationships.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T07:19:37.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Domain\\Entities\\Course.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Domain\\Entities\\Course.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Domain\\Entities\\Course.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.Domain\\Entities\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T07:16:41.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BankInfo.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Domain\\Entities\\BankInfo.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Domain\\Entities\\BankInfo.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Domain\\Entities\\BankInfo.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.Domain\\Entities\\BankInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T07:18:36.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Address.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Domain\\Entities\\Address.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Domain\\Entities\\Address.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Domain\\Entities\\Address.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.Domain\\Entities\\Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T07:15:23.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AcademicInfo.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Domain\\Entities\\AcademicInfo.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Domain\\Entities\\AcademicInfo.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Domain\\Entities\\AcademicInfo.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.Domain\\Entities\\AcademicInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T07:17:53.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Domain\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Domain\\Entities\\Student.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Domain\\Entities\\Student.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.Domain\\Entities\\Student.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAB4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T07:13:51.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Domain\\Entities\\Department.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Domain\\Entities\\Department.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Domain\\Entities\\Department.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.Domain\\Entities\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T07:16:11.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20251009093847_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Infrastructure\\Migrations\\20251009093847_InitialCreate.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Infrastructure\\Migrations\\20251009093847_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Infrastructure\\Migrations\\20251009093847_InitialCreate.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.Infrastructure\\Migrations\\20251009093847_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T09:38:48.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20251009093612_FixRelationships.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Infrastructure\\Migrations\\20251009093612_FixRelationships.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Infrastructure\\Migrations\\20251009093612_FixRelationships.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Infrastructure\\Migrations\\20251009093612_FixRelationships.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.Infrastructure\\Migrations\\20251009093612_FixRelationships.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T09:36:12.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Parent.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Domain\\Entities\\Parent.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Domain\\Entities\\Parent.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Domain\\Entities\\Parent.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.Domain\\Entities\\Parent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T07:14:46.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "StudentEnrollmentApp.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj",
+              "RelativeToolTip": "StudentEnrollmentApp.Application\\StudentEnrollmentApp.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-08T04:17:10.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "StudentEnrollmentApp.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Infrastructure\\StudentEnrollmentApp.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Infrastructure\\StudentEnrollmentApp.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Infrastructure\\StudentEnrollmentApp.Infrastructure.csproj",
+              "RelativeToolTip": "StudentEnrollmentApp.Infrastructure\\StudentEnrollmentApp.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-08T04:27:44.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.305\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.305\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.305\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.305\\Sdks\\Microsoft.NET.Sdk.Razor\\targets\\Microsoft.NET.Sdk.Razor.MvcApplicationPartsDiscovery.targets",
+              "ViewState": "AgIAACQAAAAAAAAAAAAmwDUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-10-08T11:08:36.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DeleteStudentHandler.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Application\\Commands\\DeleteStudent\\DeleteStudentHandler.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Application\\Commands\\DeleteStudent\\DeleteStudentHandler.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Application\\Commands\\DeleteStudent\\DeleteStudentHandler.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.Application\\Commands\\DeleteStudent\\DeleteStudentHandler.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T09:21:24.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "DeleteStudentCommand.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Application\\Commands\\DeleteStudent\\DeleteStudentCommand.cs",
+              "RelativeDocumentMoniker": "StudentEnrollmentApp.Application\\Commands\\DeleteStudent\\DeleteStudentCommand.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\StudentEnrollmentApp\\StudentEnrollmentApp.Application\\Commands\\DeleteStudent\\DeleteStudentCommand.cs",
+              "RelativeToolTip": "StudentEnrollmentApp.Application\\Commands\\DeleteStudent\\DeleteStudentCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T09:32:08.104Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
